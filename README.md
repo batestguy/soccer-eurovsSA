@@ -23,7 +23,7 @@ never runs MCMC or model fitting at request time.
 
 ## Video walkthrough
 
-**[Watch or download the walkthrough (3:23, 1080p MP4)](https://github.com/batestguy/soccer-eurovsSA/raw/refs/heads/main/docs/demo/soccer-app-walkthrough.mp4)**
+**[Watch or download the walkthrough (3:23, 1080p MP4)](https://cdn.jsdelivr.net/gh/batestguy/soccer-eurovsSA@main/docs/demo/soccer-app-walkthrough.mp4)**
 
 Follow the clicks through all eight tabs, with full-size charts and captions. The walkthrough
 shows how to compare confederations, read the uncertainty ranges in the 50,000-run replay, and
